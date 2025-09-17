@@ -1,0 +1,37 @@
+body {
+    background-color: rgb(185, 185, 185);
+}
+
+.Imagens {
+    font-family: Arial;
+    border-radius: 10px;
+    margin: 40px;
+    padding: 30px;
+    background-color: white;
+    width: 300px;
+    text-align: center;
+}
+
+.preço {
+    color:  red;
+    font-family: Arial;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial;
+}
+
+.menu {
+    text-align: center;
+    color: black;
+    font-family: Arial;
+}
+
+form {
+    border: 1px solid black;
+    text-align: center;
+    background-color: white;
+    width: 400px;
+    margin: 40px
+}
